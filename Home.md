@@ -1,11 +1,13 @@
 Introduction
 -------------------------------------------------------------------------------
 
-TRAC is a macro language, meaning it consists solely of replacing strings of text with other strings of text.  Despite this seeming simplicity, it's capable of very sophisticated programming constructs.  TRAC was originally created in the sixties by Calvin Mooers and implemented by Peter Deutsch.  The best introduction to TRAC is to read Mooers original user manual, which you can find online on the following page:
+TRAC Language is a macro language, meaning it consists solely of replacing strings of text with other strings of text.  Despite this seeming simplicity, it's capable of very sophisticated programming constructs.  TRAC was originally created in the sixties by Calvin Mooers and implemented by Peter Deutsch.  TRAC Language is not related to the issue tracking software with the same name.  
+
+The best introduction to TRAC is to read Mooers original user manual, which you can find online on the following page:
   
 * Calvin Mooers - TRAC User Manual [TRAC T64 Version](https://web.archive.org/web/20050205173449/http://tracfoundation.org:80/t64tech.htm)
     
-* TRAC was featured in Computer Lib/Dream Machines by Ted Nelson.
+* TRAC was featured in Computer Lib/Dream Machines by Ted Nelson, which is how I originally heard of it.
 
 * There's a version of TRAC called MINT which was used to write a version of EMACS called FreeMACS.  You can find a version of it here: [C++ Windows/Linux/MacOS X port of Russell Nelson's FreeMACS](https://github.com/msandiford/Freemacs)
 
